@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+	<meta charset="UTF-8">
+    <meta name="keywords" content="Rezervacija, hotel, sobe">
+    <meta name="autor" content="Eugen Ivanišević">
+    <meta name="opis" content="Stranica za rezervaciju sobe">
+	<title>Rezervacija sobe</title>
+    <link rel="icon" href="../dokumenti/slike/logo.png">
+    <link rel="stylesheet" href="../css/eivanisev21.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/eivanisev21_responzivni_dizajn.css">
+</head>
+
+<body>
+    <script src="../jsk/eivanisev21.js"></script>
+    <noscript>Preglednik NE može izvršiti JavaScript!</noscript>
+    <header>
+        <a href="../html/index.html">
+            <img src="../dokumenti/slike/logo.png" alt="Logo hotela" width="128" height="128">
+        </a>
+        <h1>Rezervacija sobe</h1>
+    </header>
+
+    &nbsp;
+
+    <nav>
+        <p>IZBORNIK:</p>
+        <ul class="izbornik">
+          <li><a href="index.html">Početna stranica</a></li>
+          <li><a href="../dokumentacija/autor.html">O autoru</a></li>
+          <li><a href="../dokumentacija/dokumentacija.html">Dokumentacija</a></li>
+          <li class="trenutna"><a href="rezervacija.html">Rezervacija sobe</a></li>
+          <li><a href="ponuda1.html">Ponuda broj jedan</a></li>
+          <li><a href="ponuda2.html">Ponuda broj dva</a></li>
+          <li><a href="ponuda3.html">Ponuda broj tri</a></li>
+        </ul>
+    </nav>
+
+    <br>
+    <div id="rezerv">
+        <fieldset id="rezer">
+            <legend>Forma za rezervaciju</legend>
+            <form action="https://spider.foi.hr/OWT/materijali/ispis_forme.php" method="post" novalidate>
+                <div id="PrviDio">
+                <fieldset class="PrviDioDio">
+                    <legend>Osobni podaci</legend>
+                    <label>Ime:</label>
+                    <input type="text" name="ime" id="ime" required><br>
+                    <label>Prezime:</label>
+                    <input type="text" name="prezime" id="prezime" required><br>
+                    <label>E-mail:</label>
+                    <input type="email" name="email" id="email" required><br>
+                    <label>Telefon:</label>
+                    <input type="tel" name="telefon" id="telefon" required><br>
+                </fieldset>
+                </div>
+                <div id="DrugiDio">
+                <fieldset class="DrugiDioDio">
+                    <legend>Detalji rezervacije</legend>
+                    <label>Broj osoba:</label>
+                    <input type="number" name="broj_osoba" id="broj_osoba" min="1" max="10" required><br>
+                    <label>Datum dolaska:</label>
+                    <input type="date" name="datum" id="datum" required><br>
+                    <label>Vrijeme dolaska:</label>
+                    <input type="time" name="vrijeme" id="vrijeme" required><br>
+                    <label>Dodatne usluge:</label>
+                    <select name="dodatne_usluge" id="dodatne_usluge">
+                        <option value="0">Nema dodatnih usluga</option>
+                        <option value="1">Doručak</option>
+                        <option value="2">Ručak</option>
+                        <option value="3">Večera</option>
+                    </select><br>
+                    <label>Napomena:</label>
+                    <textarea name="napomena" id="napomena"></textarea><br>
+                </fieldset>
+                </div>
+                <button type="submit" id="slanje">Pošalji</button>
+                <button type="reset">Poništi</button>
+            </form>
+        </fieldset>
+    </div>
+
+    <div id="gresk">
+        <p id="sk1" class="makni">Ime ne smije sadržavati posebne znakove.</p>
+        <p id="sk2" class="makni">Prezime ne smije sadržavati posebne znakove.</p>
+        <p id="sk3" class="makni">E-mail adresa nije u ispravnom formatu.</p>
+        <p id="sk4" class="makni">Telefonski broj nije u ispravnom formatu.</p>
+        <p id="sk5" class="makni">Napomena ne smije sadržavati posebne znakove.</p>
+        <p id="sk6" class="makni">Napomena mora sadržavati između 10 i 1000 znakova, bez posebnih znakova.</p>
+        <p id="sk7" class="makni">Odaberite datum koji nije prošao.</p>
+        <p id="sk8" class="makni">Odaberite vrijeme koje nije prošlo.</p>
+        <p id="sk9" class="makni">Trebate odabrati barem jednu osobu.</p>
+        <p id="sk10" class="makni">Molimo popunite sva obavezna polja.</p>
+    </div>
+
+    <footer>
+        <p>
+            &#169; 2023 Eugen Ivanišević
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                <img src="../dokumenti/slike/CC_BY-SA_icon.svg.png" alt="Slika licence"  width="120" height="45">
+            </a>    
+
+            <a href="https://validator.w3.org/check?uri=https://spider.foi.hr/OWT/2023/zadaca_02/eivanisev21/ostalo/rezervacija.html">
+                <img src="../dokumenti/slike/HTML5.png" alt="HTML5 logo" width="100" height="100">
+            </a>
+        </p>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+* {
+    font-family: Arial;
+}
+
+body {
+    margin: 0px;
+}
+
+p, h1, h2, h3 q {
+    margin: 5px;
+}
+
+header {
+    color:rgb(54, 54, 219);
+    background-color:rgb(202, 181, 86)
+}
+
+h1 {
+    font-family: 'Lobster', cursive;;
+}
+
+q.more {
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+h2 + table {
+    text-align: center;
+} 
+
+figure ~ h2 {
+    color: black;
+} 
+
+a:visited {
+    color: rgb(174, 80, 174);
+}
+
+input:focus {
+    outline: 2px solid blue;
+}
+
+iframe.karta {
+    border: 3px solid black;
+    width: 600px;
+    height: 450px;
+}
+
+table.tablica, .tablica th, .tablica td {
+    border: 1px solid black
+}
+
+table > tbody{
+    background-color: rgb(185, 241, 241);
+}
+
+.tablica tbody tr:hover{
+    background-color: rgb(54, 124, 124);
+}
+
+table tr:nth-child(even) {
+    background-color: #8cbdf1;
+}
+
+tr th {
+    background-color: rgb(95, 134, 206);
+} 
+
+.galerija {
+    text-align: center;
+    width: 100%;         
+    height: auto;        
+    padding: 5px;        
+    border: 1px solid #ccc; 
+    margin: 10px;
+}
+
+#rezerv {
+    width: auto;         
+    height: auto;        
+    padding: 5px;        
+    border: 1px solid #ccc; 
+    margin: 5px;
+}
+
+#kart {
+    position: relative;
+    float: right;
+}
+
+#video {
+    text-align: center;
+}
+
+.trenutna a {
+    font-family: 'Pacifico', cursive;
+    color:firebrick;
+    background-color:rgb(202, 181, 86)
+}
+
+.izbornik  a:hover {
+    background-color:yellowgreen;
+}
+
+
+[alt="Banner"] {
+    width:100%;
+}
+
+.podebljano {
+    font-weight: bold;
+}
+
+.ukoso {
+    font-style: italic;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 5px;
+}
+
+.grid > div {
+    background-color: rgb(202, 181, 86);
+    text-align: center;
+    padding: 5px;
+}
+
+[alt="Slika 4"]:hover,[alt="Slika 1"]:hover,[alt="Slika 2"]:hover,[alt="Slika 3"]:hover,[alt="Slika 5"]:hover {
+    transition: transform 0.5s;
+    transform: scale(1.07);
+}
+
+.oAutoru {
+    width: 400px;         
+    height: 400px;        
+    padding: 5px;        
+    border: 1px solid #ccc; 
+    margin: 5px;
+    overflow: scroll;
+}
+
+#gresk {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(222, 79, 79);
+    padding: 50px;
+}
+
+.makni {
+    display: none;
+} 

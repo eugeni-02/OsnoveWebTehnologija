@@ -1,0 +1,281 @@
+@media screen and  (max-width: 480px) {
+    * {
+        font-size: 14px;
+        overflow-x: hidden;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: auto;
+        grid-gap: 5px;
+    }
+    #kart {
+        position: relative;
+        float: initial;
+    }
+    iframe.karta {
+        width: 80%;
+        height: 250px;
+        margin: 5px;
+    }
+    .galerija, div, video {
+        width: 100%;
+        height: auto;
+        margin: 0px;
+        padding: 0px;
+    }
+    [alt="Interaktivn slika"],[alt="Ugodna soba"],[alt="Vecera za dvoje"],[alt="Obitelj"],[alt="Slika 1"], [alt="Slika 2"], [alt="Slika 3"], [alt="Slika 4"], [alt="Slika 5"] {
+        width: 100%;
+        height: auto;
+    }
+    .grid {
+        width: 100%;
+        height: auto;
+    }
+    #rezerv, #rezer {
+        width: auto;         
+        height: auto;        
+    }
+    #kontakt{
+        width: auto;         
+        height: auto;
+        margin: 15px;
+    }
+    textarea {
+        max-width: 95%;
+    }
+
+    input[type="text"], input[type="email"], input[type="tel"], input[type="number"],input[type="date"],input[type="time"], textarea, select {
+        width: 90%;
+        margin: 5px;
+        display: block;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        width: 100%;
+        padding: 5px;
+        border-spacing: 5px;
+        margin-top: 10px;
+        
+    }
+
+    select {
+        width: 96%;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .galerija img {
+        width: 100%;
+    }
+    
+    .galerija {
+        width: 100%;
+        margin: 0;
+        padding: 0; 
+        border: 0;
+    }
+
+    .galerija figure {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    [class="video"] {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    [id="cjenik"] {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .sakrij{
+        display: none;
+    }
+
+
+    [id="kontakt"] {
+        width: 95%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    [id="kontakt"] fieldset {
+        width: 99%;
+        margin: 0;
+        padding: 0;
+        
+    }
+
+    .grid div {
+        padding: 0;
+    }
+
+
+
+    nav {
+        width: 100%;
+        text-align: center; 
+        background-color: #f2f2f2; 
+    }
+      
+    nav ul {
+        display: none; 
+    }
+      
+    nav p {
+        cursor: pointer;
+    }
+      
+    nav:hover ul {
+        display: block;
+    }
+      
+    nav li {
+        margin: 10px 0;
+    }
+      
+    nav a {
+        color: #000;
+        text-decoration: none;
+    }
+      
+    nav a:hover {
+        text-decoration: underline;
+    }
+}
+
+
+
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+    * {
+        font-size: 14px;
+    }
+
+    body {
+        background-color: #222;
+        color: #fff;
+    }
+
+    nav {
+        background-color: #333;
+    }
+
+    figure ~ h2 {
+        color: #fff;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: auto;
+        grid-gap: 5px;
+    }
+    #kart {
+        position: relative;
+        float: initial;
+    }
+    iframe.karta {
+        width:60%;
+        height: 250px;
+        margin: 5px;
+    }
+    .galerija, div, video {
+        width: 100%;
+        height: auto;
+        margin: 0px;
+        padding: 0px;
+    }
+    [alt="Interaktivn slika"],[alt="Ugodna soba"],[alt="Vecera za dvoje"],[alt="Obitelj"],[alt="Slika 1"], [alt="Slika 2"], [alt="Slika 3"], [alt="Slika 4"], [alt="Slika 5"] {
+        width: 100%;
+        height: auto;
+    }
+    .grid {
+        width: 100%;
+        height: auto;
+    }
+
+    table.tablica, .tablica th, .tablica td {
+        border: 1px solid white;
+    }
+
+    #galerija {
+        border: 0;
+    }
+
+    table {
+        color: black;
+    }
+
+    #video {
+        padding: 0;
+    }
+
+    .grid > div {
+        padding: 0;
+    }
+
+}
+@media screen and (min-width: 1025px) {
+    .grid {
+        display: grid;
+        grid-template-columns: auto;
+        grid-gap: 5px;
+    }
+    .grid > div {
+        max-width: 1024px;
+    }
+    #kart {
+        position: relative;
+        float: initial;
+        margin: 5px;
+    }
+    iframe.karta {
+        width:50%;
+        height: 300px;
+    }
+    #kart {
+        text-align: left;
+    }
+
+    .galerija {
+        padding: 0px;
+        border: 0;
+        margin: 0px;
+    }
+
+
+
+    #PrviDio, #DrugiDio {
+        width: 50%;
+        float: left;
+    }
+
+
+    .grid {
+        grid-template-columns: auto auto;
+    }
+
+    .grid > div {
+        max-width: 100%;
+    }
+    .grid img {
+        max-width: 400px;
+        height: auto;
+    }
+
+}
